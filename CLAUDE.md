@@ -6,6 +6,7 @@
 - À chaque modification, augmenter le numéro dans `sw.js` (`const C='repas-vN'`).
 - `PR`, `AC`, `KN` et `build()` : « Mon idée de plat », recettes construites pour le Companion et la friteuse à air. `parse()` lit une recette collée. Plats gardés dans `P.mine`.
 - `ING` : ingrédients, magasin, calories, rendement à la cuisson. `D` : plats. `G` : 4 heures. `score` : règles des propositions.
+- Pages : `drawDay()` (menu du jour, décongélation, pois chiches à tremper), semaine, courses, `drawCook()` (séance du dimanche), objectif. `W.e` mangé, `W.k` cuisiné, `W.f` fromage au lieu du yaourt.
 - Tout en français, sans anglicismes, avec c. à café et c. à soupe. Téléphone Android : textes courts, gros boutons.
 - Règle d'or : une viande ou un poisson et un seul accompagnement, le moins d'ingrédients possible. Au moins un plat d'œufs et une seule charcuterie par semaine.
 - Le dépôt est public : ne jamais y mettre l'âge, le poids ou des informations de santé d'une personne.
