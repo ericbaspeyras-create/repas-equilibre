@@ -17,6 +17,6 @@
 - Page Semaine volontairement simple : en haut « Choisir le jour de départ » et « Tout annuler », en bas « Valider ». « Mon idée de plat » est dans « Choisir » et dans Cuisine, « Un seul repas » dans Cuisine. Ne pas ajouter de bouton en haut.
 - Étiquette `x` : plat seulement sur demande. `W.p` : plat choisi par la personne.
 - Tout en français, sans anglicismes, avec c. à café et c. à soupe. Téléphone Android : textes courts, gros boutons.
-- Règle d'or : une viande ou un poisson et un seul accompagnement, le moins d'ingrédients possible. Chaque semaine : une omelette un soir, des œufs au plat un midi à 3 jours et demi de l'omelette, un repas au jambon blanc (`kin()`, `must()`), et une charcuterie maison au maximum.
+- Règle d'or : une viande ou un poisson et un seul accompagnement, le moins d'ingrédients possible. Chaque semaine : une omelette un soir, des œufs au plat un midi à 3 jours et demi de l'omelette, un repas au jambon blanc (`kin()`, `must()`), et une charcuterie maison une semaine sur deux (`hcT()`, `W.hc`).
 - Le dépôt est public : ne jamais y mettre l'âge, le poids ou des informations de santé d'une personne.
 - Ne jamais promettre une perte de poids : toujours parler d'estimation.
