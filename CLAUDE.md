@@ -1,0 +1,11 @@
+# Repas équilibré : consignes pour Claude
+
+- Appli web d'une seule page, sans outil de construction : tout est dans `index.html`. `sw.js` gère le mode hors ligne.
+- Mise en ligne par GitHub Pages à chaque envoi sur `main` : https://ericbaspeyras-create.github.io/repas-equilibre/
+- Garder tous les chemins relatifs. L'adresse est partagée avec d'autres applis : ne toucher qu'aux caches `repas-…` et aux clés `repas-…`.
+- À chaque modification, augmenter le numéro dans `sw.js` (`const C='repas-vN'`).
+- `ING` : ingrédients, magasin, calories, rendement à la cuisson. `D` : plats. `G` : 4 heures. `score` : règles des propositions.
+- Tout en français, sans anglicismes, avec c. à café et c. à soupe. Téléphone Android : textes courts, gros boutons.
+- Règle d'or : une viande ou un poisson et un seul accompagnement, le moins d'ingrédients possible. Au moins un plat d'œufs et une seule charcuterie par semaine.
+- Le dépôt est public : ne jamais y mettre l'âge, le poids ou des informations de santé d'une personne.
+- Ne jamais promettre une perte de poids : toujours parler d'estimation.
