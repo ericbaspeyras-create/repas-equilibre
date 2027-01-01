@@ -4,6 +4,7 @@
 - Mise en ligne par GitHub Pages à chaque envoi sur `main` : https://ericbaspeyras-create.github.io/repas-equilibre/
 - Garder tous les chemins relatifs. L'adresse est partagée avec d'autres applis : ne toucher qu'aux caches `repas-…` et aux clés `repas-…`.
 - À chaque modification, augmenter le numéro dans `sw.js` (`const C='repas-vN'`).
+- `PR`, `AC`, `KN` et `build()` : « Mon idée de plat », recettes construites pour le Companion et la friteuse à air. `parse()` lit une recette collée. Plats gardés dans `P.mine`.
 - `ING` : ingrédients, magasin, calories, rendement à la cuisson. `D` : plats. `G` : 4 heures. `score` : règles des propositions.
 - Tout en français, sans anglicismes, avec c. à café et c. à soupe. Téléphone Android : textes courts, gros boutons.
 - Règle d'or : une viande ou un poisson et un seul accompagnement, le moins d'ingrédients possible. Au moins un plat d'œufs et une seule charcuterie par semaine.
