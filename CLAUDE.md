@@ -9,7 +9,7 @@
 - Pages : `drawDay()` (menu du jour, décongélation, pois chiches à tremper), semaine, courses, `drawCook()` (séance de cuisine), objectif. `W.e` mangé, `W.k` cuisiné, `W.f` fromage au lieu du yaourt.
 - Menus de 7 jours à partir de n'importe quel jour : la clé `repas-AAAA-MM-JJ` est le jour de départ, l'indice 0 à 6 compte depuis ce jour, `J` est recalé par `load()`. `W.b` : jours entre la cuisine et le départ (0, 1 ou 2). `fg()` : réfrigérateur 3 jours après la cuisine, sinon congélateur. `ask()` et `startV()` : question à l'ouverture. Jamais de jour fixe (dimanche, lundi) dans les textes.
 - `P.f` : profil de la deuxième personne (page Objectif, « Ma femme »), saisi sur le téléphone. Pas d'objectif de perte de poids pour elle.
-- `reps()` : ingrédients repris dans la semaine, évités par `score()`. `FAM` réunit les ingrédients proches (lentilles, haricots secs, tomates et ratatouille). `vary()` : bouton « Varier mon menu » du bilan, pour un menu déjà validé. 4 heures : 7 différentes par semaine. `BASE` : pain, laitages et condiments, non comptés.
+- `reps()` : ingrédients repris dans la semaine, évités par `score()`. `FAM` réunit les ingrédients proches (lentilles, haricots secs, tomates et ratatouille). Pas de bouton pour varier : « Tout annuler » propose aussitôt un nouveau menu. 4 heures : 7 différentes par semaine. `BASE` : pain, laitages et condiments, non comptés.
 - Ingrédients refusés, à ne jamais ajouter : champignons, boulgour, quinoa, cabillaud, crevettes, lapin, pintade, foies de volaille, maquereau, dorade, calamars, blettes, chou rouge, artichauts, blé tendre, polenta, sarrasin, veau, chou vert, courgettes, navets, butternut, asperges, concombre, patates douces, fèves, coriandre.
 - `bilan()` : affiché dans Semaine dès que tous les plats sont validés. `range()` : fourchette de calories. `fixes()` : nombre minimum de changements, plats choisis compris, appliqués seulement si la personne accepte.
 - Pas assez de calories : `quant()` garde les plats et augmente la grande part (`W.m[repas]={id,q}`, 50 % au maximum, annulé si le plat change). Trop : `fixes()` propose d'autres plats. Utiliser `un(W,s)` pour les parts d'un repas et `gk(W,s)` pour ses calories.
@@ -17,6 +17,6 @@
 - Page Semaine volontairement simple : en haut « Choisir le jour de départ » et « Tout annuler », en bas « Valider ». « Mon idée de plat » est dans « Choisir » et dans Cuisine, « Un seul repas » dans Cuisine. Ne pas ajouter de bouton en haut.
 - Étiquette `x` : plat seulement sur demande. `W.p` : plat choisi par la personne.
 - Tout en français, sans anglicismes, avec c. à café et c. à soupe. Téléphone Android : textes courts, gros boutons.
-- Règle d'or : une viande ou un poisson et un seul accompagnement, le moins d'ingrédients possible. Au moins un plat d'œufs et une seule charcuterie par semaine.
+- Règle d'or : une viande ou un poisson et un seul accompagnement, le moins d'ingrédients possible. Chaque semaine : une omelette un soir, des œufs au plat un midi à 3 jours et demi de l'omelette, un repas au jambon blanc (`kin()`, `must()`), et une charcuterie maison au maximum.
 - Le dépôt est public : ne jamais y mettre l'âge, le poids ou des informations de santé d'une personne.
 - Ne jamais promettre une perte de poids : toujours parler d'estimation.
