@@ -10,6 +10,7 @@
 - Menus de 7 jours à partir de n'importe quel jour : la clé `repas-AAAA-MM-JJ` est le jour de départ, l'indice 0 à 6 compte depuis ce jour, `J` est recalé par `load()`. `W.b` : jours entre la cuisine et le départ (0, 1 ou 2). `fg()` : réfrigérateur 3 jours après la cuisine, sinon congélateur. `ask()` et `startV()` : question à l'ouverture. Jamais de jour fixe (dimanche, lundi) dans les textes.
 - `P.f` : profil de la deuxième personne (page Objectif, « Ma femme »), saisi sur le téléphone. Pas d'objectif de perte de poids pour elle.
 - `reps()` : ingrédients repris dans la semaine, évités par `score()`. `BASE` : pain, laitages et condiments, non comptés.
+- Ingrédients refusés, à ne jamais ajouter : champignons, boulgour, quinoa, cabillaud, crevettes, lapin, pintade, foies de volaille, maquereau, dorade, calamars, blettes, chou rouge, artichauts, blé tendre, polenta, sarrasin.
 - `rebalance()` : bouton « Rééquilibrer la semaine », 4 changements au maximum, jamais les plats choisis (`W.p`), mangés, cuisinés ou passés. Étiquette `x` : plat seulement sur demande.
 - Tout en français, sans anglicismes, avec c. à café et c. à soupe. Téléphone Android : textes courts, gros boutons.
 - Règle d'or : une viande ou un poisson et un seul accompagnement, le moins d'ingrédients possible. Au moins un plat d'œufs et une seule charcuterie par semaine.
