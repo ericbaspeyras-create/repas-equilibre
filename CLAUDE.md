@@ -15,6 +15,7 @@
 - Pas assez de calories : `quant()` garde les plats et augmente la grande part (`W.m[repas]={id,q}`, 50 % au maximum, annulé si le plat change). Trop : `fixes()` propose d'autres plats. Utiliser `un(W,s)` pour les parts d'un repas et `gk(W,s)` pour ses calories.
 - Deux apparences : couleurs, et noir et blanc (`data-look=nb`, clé `repas-look`). Toujours passer par les variables de couleur.
 - Page Semaine volontairement simple : en haut « Choisir le jour de départ » et « Tout annuler », en bas « Valider ». « Mon idée de plat » est dans « Choisir » et dans Cuisine, « Un seul repas » dans Cuisine. Ne pas ajouter de bouton en haut.
+- `RV` : version des règles de menu, à augmenter quand une règle de proposition change. `oldM()` refait ou propose de refaire un menu enregistré avec d'anciennes règles.
 - Étiquette `x` : plat seulement sur demande. `W.p` : plat choisi par la personne.
 - Tout en français, sans anglicismes, avec c. à café et c. à soupe. Téléphone Android : textes courts, gros boutons.
 - Règle d'or : une viande ou un poisson et un seul accompagnement, le moins d'ingrédients possible. Chaque semaine : une omelette un soir, des œufs au plat un midi à 3 jours et demi de l'omelette, un repas au jambon blanc (`kin()`, `must()`), et une charcuterie maison une semaine sur deux (`hcT()`, `W.hc`).
