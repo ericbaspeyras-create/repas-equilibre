@@ -13,7 +13,7 @@
 - Ingrédients refusés, à ne jamais ajouter : champignons, boulgour, quinoa, cabillaud, crevettes, lapin, pintade, foies de volaille, maquereau, dorade, calamars, blettes, chou rouge, artichauts, blé tendre, polenta, sarrasin, veau, chou vert, courgettes, navets, butternut, asperges, concombre, patates douces, fèves, coriandre.
 - `bilan()` : affiché dans Semaine dès que tous les plats sont validés. `range()` : fourchette de calories. `fixes()` : nombre minimum de changements, plats choisis compris, appliqués seulement si la personne accepte.
 - Pas assez de calories : `quant()` garde les plats et augmente la grande part (`W.m[repas]={id,q}`, 50 % au maximum, annulé si le plat change). Trop : `fixes()` propose d'autres plats. Utiliser `un(W,s)` pour les parts d'un repas et `gk(W,s)` pour ses calories.
-- Deux apparences : couleurs, et noir et blanc (`data-look=nb`, clé `repas-look`). Toujours passer par les variables de couleur.
+- Une seule apparence, en couleurs (noir et blanc essayé puis retiré). Toujours passer par les variables de couleur.
 - Page Semaine volontairement simple : en haut « Choisir le jour de départ » et « Tout annuler », en bas « Valider ». « Mon idée de plat » est dans « Choisir » et dans Cuisine, « Un seul repas » dans Cuisine. Ne pas ajouter de bouton en haut.
 - `RV` : version des règles de menu, à augmenter quand une règle de proposition change. `oldM()` refait ou propose de refaire un menu enregistré avec d'anciennes règles.
 - Étiquette `x` : plat seulement sur demande. `W.p` : plat choisi par la personne.
